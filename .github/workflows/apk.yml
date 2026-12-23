@@ -5,8 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -o drakXbooster.zip
-      - run: echo 'android { compileOptions { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 } }' >> app/build.gradle.kts
+      - run: unzip -o "drakXbooster (1).zip"
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
